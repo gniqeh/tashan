@@ -45,47 +45,19 @@ kasutatakse näiteks väliste tööde või päringute jaoks.
 
 Nende õiguste erinevus on järgmine:
 
-  ------------------------------------------------------------------------------------
-  Õiguse kategooria  PostgreSQL     schXs          schXab            Selgitus
-                     operatsioon                                     
-  ------------------ -------------- -------------- ----------------- -----------------
-  Schema kasutus     USAGE ON       ✅ Vaikimisi   ✅ Vaikimisi      Põhiline
-                     SCHEMA         olemas         olemas            juurdepääs
-
-  Andmete päring     SELECT         ✅ Vaikimisi   ✅ Vaikimisi      Äriandmete
-                                    olemas         olemas            vaatamine
-
-  Andmete lisamine   INSERT         ✅ Vaikimisi   ✅ Vaikimisi      Andmete
-                                    olemas         olemas            sisestamine
-
-  Andmete muutmine   UPDATE         ✅ Vaikimisi   ✅ Vaikimisi      Andmete hooldus
-                                    olemas         olemas            
-
-  Andmete            DELETE         ✅ Vaikimisi   ⚠️ Võimalik       Vaikimisi
-  kustutamine                       olemas         eraldi anda       keelatud
-
-  Tabelite loomine   CREATE TABLE   ✅ Vaikimisi   ⚠️ Võimalik       Väldib
-                                    olemas         eraldi anda       andmestruktuuri
-                                                                     segadust
-
-  Tabelistruktuuri   ALTER TABLE    ✅ Vaikimisi   ❌                Mõjutab
-  muutmine                          olemas         Põhimõtteliselt   andmemudeli
-                                                   keelatud          stabiilsust
-
-  Tabelite           DROP TABLE     ✅ Vaikimisi   ❌                Kõrge riskiga
-  kustutamine                       olemas         Põhimõtteliselt   tegevus
-                                                   keelatud          
-
-  Vaadete loomine    CREATE VIEW    ✅ Vaikimisi   ⚠️ Vajadusel      Analüütilised
-                                    olemas         võimalik anda     kasutused
-
-  Funktsioonide      CREATE         ✅ Vaikimisi   ⚠️ Vajadusel      Täiustatud
-  loomine            FUNCTION       olemas         võimalik anda     kasutused
-
-  Õiguste jagamine   GRANT          ✅ Vaikimisi   ❌                Väldib õiguste
-                                    olemas         Põhimõtteliselt   levikut
-                                                   keelatud          
-  ------------------------------------------------------------------------------------
+| Õiguse kategooria | PostgreSQL operatsioon | schXs | schXab | Selgitus |
+|---|---|---|---|---|
+| Schema kasutus | USAGE ON SCHEMA | ✅ Vaikimisi olemas | ✅ Vaikimisi olemas | Põhiline juurdepääs |
+| Andmete päring | SELECT | ✅ Vaikimisi olemas | ✅ Vaikimisi olemas | Äriandmete vaatamine |
+| Andmete lisamine | INSERT | ✅ Vaikimisi olemas | ✅ Vaikimisi olemas | Andmete sisestamine |
+| Andmete muutmine | UPDATE | ✅ Vaikimisi olemas | ✅ Vaikimisi olemas | Andmete hooldus |
+| Andmete kustutamine | DELETE | ✅ Vaikimisi olemas | ⚠️ Võimalik eraldi anda | Vaikimisi keelatud |
+| Tabelite loomine | CREATE TABLE | ✅ Vaikimisi olemas | ⚠️ Võimalik eraldi anda | Väldib andmestruktuuri segadust |
+| Tabelistruktuuri muutmine | ALTER TABLE | ✅ Vaikimisi olemas | ❌ Põhimõtteliselt keelatud | Mõjutab andmemudeli stabiilsust |
+| Tabelite kustutamine | DROP TABLE | ✅ Vaikimisi olemas | ❌ Põhimõtteliselt keelatud | Kõrge riskiga tegevus |
+| Vaadete loomine | CREATE VIEW | ✅ Vaikimisi olemas | ⚠️ Vajadusel võimalik anda | Analüütilised kasutused |
+| Funktsioonide loomine | CREATE FUNCTION | ✅ Vaikimisi olemas | ⚠️ Vajadusel võimalik anda | Täiustatud kasutused |
+| Õiguste jagamine | GRANT | ✅ Vaikimisi olemas | ❌ Põhimõtteliselt keelatud | Väldib õiguste levikut |
 
 ------------------------------------------------------------------------
 
