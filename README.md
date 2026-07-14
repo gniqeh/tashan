@@ -85,9 +85,6 @@ Selle eesmärk:
 (b) võimaldada paroolide taastamist ja administraatoriülesannete
     üleandmist.
 
-```{=html}
-<!-- -->
-```
 (4) Tehnoloogia ei saa asendada halduskorda. Tehnoloogia eesmärk on
     toetada ärikasutajaid ning vähendada tarbetuid piiranguid. Esmane
     õiguste kujundus peab olema mõistlik ja praktiline.
